@@ -2,6 +2,8 @@
 
 Let's try to put together an overview of possible technologies and frameworks for data collection, analysis and visualization.  
 
+# Open Source
+
 ## Dasling 
 <https://github.com/dasling/dasling-FE>
 
@@ -63,7 +65,7 @@ KairosDB is a fast distributed scalable time series database (Cassandra | HBase)
 ### Weak points
 + Has little DB interfaces (could be checked better)
 
-# Commercial solutions
+# Closed source solutions
 
 ## Opensense
 <http://open.sen.se/>
@@ -71,8 +73,13 @@ KairosDB is a fast distributed scalable time series database (Cassandra | HBase)
 ### Short description
 
 ### Strong points
++ Easy to set up
++ API documented
++ Control to with building block
 
 ### Weak points
++ Data ownership
++ External database
 
 ## Xively
 <https://xively.com/>
@@ -81,5 +88,9 @@ KairosDB is a fast distributed scalable time series database (Cassandra | HBase)
 ### Short description
 
 ### Strong points
++ Easy to set up
++ API documented
 
 ### Weak points
++ Data ownership
++ External database
