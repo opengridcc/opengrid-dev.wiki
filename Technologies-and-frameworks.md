@@ -51,3 +51,14 @@ KairosDB is a fast distributed scalable time series database (Cassandra | HBase)
 ### Strong points
 
 ### Weak points
+
+## FHEM
+<http://fhem.de/fhem.html>
+
+### Short description
+
+### Strong points
++ Lots of interfaces to existing commercially available home automation HW
+ 
+### Weak points
++ Has little DB interfaces (could be checked better)
