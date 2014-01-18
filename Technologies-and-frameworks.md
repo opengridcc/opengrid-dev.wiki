@@ -62,3 +62,24 @@ KairosDB is a fast distributed scalable time series database (Cassandra | HBase)
  
 ### Weak points
 + Has little DB interfaces (could be checked better)
+
+# Commercial solutions
+
+## Opensense
+<http://open.sen.se/>
+
+### Short description
+
+### Strong points
+
+### Weak points
+
+## Xively
+<https://xively.com/>
+
+
+### Short description
+
+### Strong points
+
+### Weak points
