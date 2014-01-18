@@ -34,7 +34,7 @@ KairosDB is a fast distributed scalable time series database (Cassandra | HBase)
 + MQTT support? (if we bridge, what with QoS support?)
 + REST support overkill?
 
-###ThingSpeak
+##ThingSpeak
 <https://github.com/iobridge/ThingSpeak>
 
 ### Short description
