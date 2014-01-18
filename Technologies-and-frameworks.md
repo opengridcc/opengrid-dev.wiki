@@ -8,6 +8,17 @@ Let's try to put together an overview of possible technologies and frameworks fo
 <https://github.com/dasling/dasling-FE>
 
 ### Short description
+dasling interconnects sensors and actuators through calculation steps and stores all this in a DB.
+
+dasling allows you to:
++ log sensor readings to a database
++ abstraction sensor readings to variables
++ perform calculations on these variables (custom plug-in algorithms)
++ store the results of these calculation, or calculate further on these results, and so on
++ do calculation based on historical sensor data (and calculation results)
++ send actions to actuators based on these calculations
+
+dasling can be useful for a range of interesting stuff, e.g. interconnecting hardware around the globe, performing home automation, driving a led system, ...
 
 ### Strong points
 + Distributed, hence some security by default
