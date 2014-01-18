@@ -1,4 +1,4 @@
-Back to [Home].
+[Home][Home]
 
 Let's try to put together an overview of possible technologies and frameworks for data collection, analysis and visualization.  
 
