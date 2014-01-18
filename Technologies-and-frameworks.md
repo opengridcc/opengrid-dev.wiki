@@ -51,10 +51,13 @@ KairosDB is a fast distributed scalable time series database (Cassandra | HBase)
 <https://github.com/iobridge/ThingSpeak>
 
 ### Short description
+ThingSpeak is an open source “Internet of Things” application and API to store and retrieve data from things using HTTP over the Internet or via a Local Area Network. With ThingSpeak, you can create sensor logging applications, location tracking applications, and a social network of things with status updates.
 
 ### Strong points
++ Apparently more active nowadays
 
 ### Weak points
++ Simplistic DB design (https://github.com/iobridge/thingspeak/blob/master/db/schema.rb), but maybe SQL DDL hidden in program too, so should be setup to test this.
 
 ## homA
 <https://github.com/binarybucks/homA>
