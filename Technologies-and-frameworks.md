@@ -42,3 +42,12 @@ KairosDB is a fast distributed scalable time series database (Cassandra | HBase)
 ### Strong points
 
 ### Weak points
+
+## homA
+<https://github.com/binarybucks/homA>
+
+### Short description
+
+### Strong points
+
+### Weak points
