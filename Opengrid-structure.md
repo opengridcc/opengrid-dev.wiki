@@ -1,7 +1,5 @@
 Opengrid consists of several classes and software packages. I propose to use this page as a general overview of the intended functionality of these components and the interactions between the components.
 
-# Dassling
-
 # Python Classes
 ## Library
 found in root/library
