@@ -79,6 +79,15 @@ ThingSpeak is an open source “Internet of Things” application and API to sto
 ### Weak points
 + Has little DB interfaces (could be checked better)
 
+# emoncms
+<https://github.com/emoncms/emoncms>
+
+### Short description
+
+### Strong points
+ 
+### Weak points
+
 # Closed source solutions
 
 ## Opensense
