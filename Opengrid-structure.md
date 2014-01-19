@@ -11,6 +11,7 @@ This module contains functions for fetching (all) sensor data / metadata from a 
 This module stores timeseries data. For each sensor a separate datafile and metafile are created. This module also provides functions for fetching data from the stored files. Usage:
 
 `tsd= TimeSeriesData(sensorid)`
+
 `tsd.getAllData()` -> returns a dictionary with two lists: one list containing timestamps and one list containing the measurements (stored as floats).
 
 ## Scripts
