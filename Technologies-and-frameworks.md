@@ -59,6 +59,24 @@ ThingSpeak is an open source “Internet of Things” application and API to sto
 ### Weak points
 + Simplistic DB design (https://github.com/iobridge/thingspeak/blob/master/db/schema.rb), but maybe SQL DDL hidden in program too, so should be setup to test this.
 
+##Elasticsearch/Kibana
+<http://www.elasticsearch.org/overview/>
+<http://www.elasticsearch.org/overview/kibana>
+
+### Short description
+Elasticsearch is build on top of Apache Lucene and permits efficient searches through semi-structured data using flexible queries. This is ideal to explore and understand data without going through the hassle of maintaining tables and performing complex queries in a relational DB. Kibana is an open source tool to visualize and interacts with logs and time-stamped data stored in Elasticsearch.
+
+### Strong points
++ No code required
++ Real-time analysis of streaming data
++ Highly scalable
++ Easy to setup nice looking UI.
++ Professional and extremely active community.
+
+### Weak points
++ TBD
+
+
 ## homA
 <https://github.com/binarybucks/homA>
 
