@@ -106,6 +106,20 @@ Elasticsearch is build on top of Apache Lucene and permits efficient searches th
  
 ### Weak points
 
+## Flot Charts (visualisation)
+<http://www.flotcharts.org/>
+
+### Short description
+Javascript (jQuery) based visualisation library, to plot arrays of data, with simple interaction options with (my)sql db trough json api
+
+### Strong points
++ Open source
++ light & easy to set up 
++ Javascript ;-)
+
+### Weak points
++ external DB
+
 # Closed source solutions
 
 ## Opensense
@@ -135,3 +149,19 @@ Elasticsearch is build on top of Apache Lucene and permits efficient searches th
 ### Weak points
 + Data ownership
 + External database
+
+## Google charts (visualisation)
+<https://developers.google.com/chart/>
+
+### Short description
+Javascript classes which render HTML5/SVG pages.
+
+### Strong points
++ Large fanbase, growing fast
++ lots of options (and examples) available,  such as carpet plots, zooming, combining multiple plottypes
++ Sandbox (ajax api playground) 
+
+### Weak points
++ external DB to be converted to a "data table/data view" object
++ lmgtfy
++ not open source
