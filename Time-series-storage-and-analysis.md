@@ -79,7 +79,10 @@ Elasticsearch is build on top of Apache Lucene and permits efficient searches th
 <https://github.com/binarybucks/homA>
 
 ### Short description
+HomA is a free and open source framework for building smart homes and connecting them to the internet of things. 
+It is designed to provide an entry into the world of home automation while also remaining highly extensible and adaptable for advanced users. 
 
+To facilitate the development of own hardware and software extensions, HomA relies on completely open technologies and standards that are available on many platforms. Hence, it uses the lightweight and open [MQTT protocol](http://mqtt.org/faq) for both data storage and command transmission. 
 The HomA framework consists of various independent software and hardware components that can be added the system simply by connecting them to the central broker. Once connected, they can publish and subscribe to various topics on the MQTT message bus in order to interact with other components. The architecture overview below should give you a good overview about the system. 
 
 ![HomA architecture](https://raw.github.com/binarybucks/homA/master/misc/artwork/homA_architecture.png)
