@@ -80,6 +80,9 @@ Elasticsearch is build on top of Apache Lucene and permits efficient searches th
 
 ### Short description
 
+The HomA framework consists of various independent software and hardware components that can be added the system simply by connecting them to the central broker. Once connected, they can publish and subscribe to various topics on the MQTT message bus in order to interact with other components. The architecture overview below should give you a good overview about the system. 
+
+![HomA architecture](https://raw.github.com/binarybucks/homA/master/misc/artwork/homA_architecture.png)
 ### Strong points
 
 ### Weak points
