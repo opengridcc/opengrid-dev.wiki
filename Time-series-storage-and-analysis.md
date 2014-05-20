@@ -117,19 +117,7 @@ In order to use FHEM you'll need a 24/7 server (Fritz!Box, NAS, RPi, PC, MacMini
 ### Weak points
 * designed for single house, not for large community project?
 
-## Flot Charts (visualisation)
-<http://www.flotcharts.org/>
 
-### Short description
-Javascript (jQuery) based visualisation library, to plot arrays of data, with simple interaction options with (my)sql db trough json api
-
-### Strong points
-+ Open source
-+ light & easy to set up 
-+ Javascript ;-)
-
-### Weak points
-+ external DB
 
 # Closed source solutions
 
