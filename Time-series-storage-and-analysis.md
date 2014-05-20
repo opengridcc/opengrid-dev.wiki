@@ -24,6 +24,7 @@ dasling can be useful for a range of interesting stuff, e.g. interconnecting har
 + Small community :)
 + Not tested, not bug free
 + Database performance compared to TS-focused databases like Kairos etc?
++ no built-in visualization, large development to do?
 
 ## Kairosdb
 <https://code.google.com/p/kairosdb/>
