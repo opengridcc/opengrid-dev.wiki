@@ -150,18 +150,3 @@ In order to use FHEM you'll need a 24/7 server (Fritz!Box, NAS, RPi, PC, MacMini
 + Data ownership
 + External database
 
-## Google charts (visualisation)
-<https://developers.google.com/chart/>
-
-### Short description
-Javascript classes which render HTML5/SVG pages.
-
-### Strong points
-+ Large fanbase, growing fast
-+ lots of options (and examples) available,  such as carpet plots, zooming, combining multiple plottypes
-+ Sandbox (ajax api playground) 
-
-### Weak points
-+ external DB to be converted to a "data table/data view" object
-+ lmgtfy
-+ not open source
