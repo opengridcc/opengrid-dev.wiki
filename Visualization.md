@@ -22,3 +22,21 @@ http://www.flotcharts.org/
 
 ### Short description
 Flot is a pure JavaScript plotting library for jQuery, with a focus on simple usage, attractive looks and interactive features.
+
+# Closed source solutions
+
+## Google charts (visualisation)
+<https://developers.google.com/chart/>
+
+### Short description
+Javascript classes which render HTML5/SVG pages.
+
+### Strong points
++ Large fanbase, growing fast
++ lots of options (and examples) available,  such as carpet plots, zooming, combining multiple plottypes
++ Sandbox (ajax api playground) 
+
+### Weak points
++ external DB to be converted to a "data table/data view" object
++ lmgtfy
++ not open source
