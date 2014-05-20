@@ -89,17 +89,23 @@ The HomA framework consists of various independent software and hardware compone
 ### Strong points
 
 ### Weak points
+* designed for single house, not for large community project?
 
 ## FHEM
 <http://fhem.de/fhem.html>
 
 ### Short description
+Fhem is a GPL'd perl server for house automation. It is used to automate some common tasks in the household like switching lamps / shutters / heating / etc. and to log events like temperature / humidity / power consumption.
 
+The program runs as a server, you can control it via web or smartphone frontends, telnet or TCP/IP directly.
+
+In order to use FHEM you'll need a 24/7 server (Fritz!Box, NAS, RPi, PC, MacMini, etc) with a perl interpreter and some attached hardware like the CUL, FHZ1300PC, etc. to access the actors and sensors. See the "Supported hardware" section below.
 ### Strong points
 + Lots of interfaces to existing commercially available home automation HW
  
 ### Weak points
 + Has little DB interfaces (could be checked better)
++ designed for single house, not for large community project?
 
 # emoncms
 <https://github.com/emoncms/emoncms>
@@ -109,6 +115,7 @@ The HomA framework consists of various independent software and hardware compone
 ### Strong points
  
 ### Weak points
+* designed for single house, not for large community project?
 
 ## Flot Charts (visualisation)
 <http://www.flotcharts.org/>
