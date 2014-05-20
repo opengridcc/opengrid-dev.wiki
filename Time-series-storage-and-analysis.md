@@ -23,6 +23,7 @@ dasling can be useful for a range of interesting stuff, e.g. interconnecting har
 ### Weak points
 + Small community :)
 + Not tested, not bug free
++ Database performance compared to TS-focused databases like Kairos etc?
 
 ## Kairosdb
 <https://code.google.com/p/kairosdb/>
@@ -56,8 +57,9 @@ ThingSpeak is an open source “Internet of Things” application and API to sto
 + Simplistic DB design (https://github.com/iobridge/thingspeak/blob/master/db/schema.rb), but maybe SQL DDL hidden in program too, so should be setup to test this.
 
 ##Elasticsearch/Kibana
-<http://www.elasticsearch.org/overview/>
-<http://www.elasticsearch.org/overview/kibana>
+
+- <http://www.elasticsearch.org/overview/>
+- <http://www.elasticsearch.org/overview/kibana>
 
 ### Short description
 Elasticsearch is build on top of Apache Lucene and permits efficient searches through semi-structured data using flexible queries. This is ideal to explore and understand data without going through the hassle of maintaining tables and performing complex queries in a relational DB. Kibana is an open source tool to visualize and interacts with logs and time-stamped data stored in Elasticsearch.
