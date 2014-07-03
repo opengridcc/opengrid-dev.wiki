@@ -4,4 +4,4 @@ Overview of possible [[technologies and frameworks|Technologies and frameworks]]
 
 [[Overview of existing classes|Opengrid structure]]
 
-[[Goals / Target functionalities  |Opengrid-whish-list]] of Opengrid
+[[Goals / Target functionalities  |Opengrid-wish-list]] of Opengrid
