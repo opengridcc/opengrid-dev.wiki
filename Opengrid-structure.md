@@ -15,6 +15,10 @@ This module stores timeseries data. For each sensor a separate datafile and meta
 `tsd.getAllData()` -> returns a dictionary with two lists: one list containing timestamps and one list containing the measurements (stored as floats).
 
 ## Scripts
-todo
+Contains jobs and (interactive) scripts.  
+
+**Jobs** are tailored scripts to run on the opengrid virtual machine on a regular basis through a crontab job.  Therefore, jobs can have absolute path settings and functionality that is only useful on this server.  Every job has a filename starting with `job_`.  Most jobs will be normal python files (no ipython notebooks).
+
+**Scripts** are pieces of code with a specific goal, like one type of data analysis.  They should be programmed in such a way that they can run on any computer configured with opengrid code.  Often, scripts are work in progress, and have the ambition to evolve into a job. 
 
 # Dasling 
