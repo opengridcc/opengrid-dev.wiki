@@ -4,11 +4,11 @@ Opengrid consists of several classes and software packages. I propose to use thi
 ## Library
 found in root/library
 ### Fluksoapi.py
-This module (?) allows to pull data from the fluxo servers.
+This module allows to pull data from the flukso servers.
 ### houseprint.py
 This module contains functions for fetching (all) sensor data / metadata from a google spreadsheet using gspread.
 ### storetimeseriesdata.py
-This module stores timeseries data. For each sensor a separate datafile and metafile are created. This module also provides functions for fetching data from the stored files. Usage:
+This module stores timeseries data in a more disk space efficient way then `fluksoapi.py`. For each sensor a separate datafile and metafile are created. This module also provides functions for fetching data from the stored files. Usage:
 
 `tsd= TimeSeriesData(sensorid)`
 
