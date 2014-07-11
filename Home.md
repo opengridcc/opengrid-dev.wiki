@@ -2,6 +2,6 @@ Welcome to the opengrid wiki!
 
 Overview of possible [[technologies and frameworks|Technologies and frameworks]].
 
-[[Overview of existing classes|Opengrid structure]]
+[[Overview of existing code|Opengrid structure]]
 
 [[Goals / Target functionalities  |Opengrid-wish-list]] of Opengrid
