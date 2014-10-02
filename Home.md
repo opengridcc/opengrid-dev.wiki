@@ -1,7 +1,13 @@
-Welcome to the opengrid wiki!
+Welcome to the *opengrid* wiki!
 
-Overview of possible [[technologies and frameworks|Technologies and frameworks]].
+*opengrid* is a collaborative project about energy and building data mining and automation.  We believe there is a need for open source tools to analyse utility data, smart meter output, comfort measurements etc and to gain knowledge from these data streams.  This knowledge can then be used to understand consumption patterns, realize energy savings, build smart automation applications, enable demand response, ...  
 
-[[Overview of existing code|Opengrid structure]]
+In this wiki, you will find the following pages:
 
-[[Goals / Target functionalities  |Opengrid-wish-list]] of Opengrid
+[[Getting started as *opengrid* developer|GettingStarted]]
+
+[[Overview of *opengrid* code|CodeOverview]]
+
+[[Goals and target functionalities op *opengrid* |opengrid-wish-list]]
+
+[[Overview of potentially useful technologies and frameworks|Technologies and frameworks]].
