@@ -28,9 +28,9 @@ On the *opengrid* server, we currently have a few jobs running that collect the 
 
 * get the file *og.txt* as mentioned above
 * start an ipython notebook in the */scripts* subfolder of the *opengrid* codebase.  You can start a notebook by opening a command window or terminal in this folder and typing "ipython notebook".  A new window should open in your browser with a list of the notebooks available in the */scripts* folder
-* click on the *Synchronize data* notebook
+* click on the *Synchronize data* notebook 
 * in the second cell, enter the path in which the data is to be saved
-* run the notebook (in the menu: cell-->run all)
+* run the notebook (in the menu: cell-->run all or type shift-enter in both cells to execute them)
 
 
 ## Running your first script
