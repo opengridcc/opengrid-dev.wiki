@@ -11,6 +11,7 @@ You need to install the following software and libraries. If it's not clear how 
 3. git (and a github account) (if on windows, you should install msysgit and then a git gui like tortoisegit)
 4. fork the opengrid repo (https://github.com/opengridcc/opengrid) to your own account 
 5. clone that repo an arbitrary location on your hard drive
+6. check out the develop branch
 
 ## Obtaining the data
 
@@ -19,6 +20,7 @@ You need to install the following software and libraries. If it's not clear how 
 We have a google spreadsheet with the meta-information of each participating household.  This data is entered in a google form by the participants and can be accessed when the password to the opengrid google account is known. 
 
 * obtain the file *og.txt* containing the passwords used in *opengrid*.  You can get this file by sending an email to roel or another opengrid developer.  Save this file in the */library* folder.
+* install the gspread library: pip install gspread.
 * in the */scripts* folder, run the script *cache_anonymous_houseprint.py*.  You can run this script by typing this in a command window or terminal: "python cache_anonymous_houseprint.py"
 
 
