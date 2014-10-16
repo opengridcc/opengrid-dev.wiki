@@ -6,12 +6,12 @@ It's not hard to run the *opengrid* code on your computer and start writing your
 
 You need to install the following software and libraries. If it's not clear how to do this, we'll have to improve this wiki.
 
-1. python 2.7 with the scientific python packages numpy, scipy and pandas
-2. ipython with the ipython notebook
-3. git (and a github account) (if on windows, you should install msysgit and then a git gui like tortoisegit)
-4. fork the opengrid repo (https://github.com/opengridcc/opengrid) to your own account 
-5. clone that repo an arbitrary location on your hard drive
-6. check out the develop branch
+1. python 2.7 with the scientific python packages numpy, scipy, matplotlib and pandas.  Windows users can install [python(x,y)](#https://code.google.com/p/pythonxy/) which comes with these dependencies and includes ipython + ipython notebook. 
+1. ipython with the ipython notebook
+1. gspread (pip install gspread)
+1. git (and a github account) (if on windows, you should install msysgit and then a git gui like tortoisegit)
+1. clone the opengrid repo (https://github.com/opengridcc/opengrid) to your hard drive.   
+1. check out the **develop branch**
 
 ## Obtaining the data
 
