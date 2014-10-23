@@ -6,10 +6,10 @@ It's not hard to run the *opengrid* code on your computer and start writing your
 
 You need to install the following software and libraries. If it's not clear how to do this, we'll have to improve this wiki.
 
-1. python 2.7 with the scientific python packages numpy, scipy, matplotlib, pandas and ipython + iypthon notebook. Windows users can install [python(x,y)](#https://code.google.com/p/pythonxy/) which comes with all these dependencies
-1. git (and a github account) (if on windows, you should install msysgit and then a git gui like tortoisegit)
-1. clone the opengrid repo (https://github.com/opengridcc/opengrid) to your hard drive.   
-1. check out the **develop branch**
+1. python 2.7 with the scientific python packages numpy, scipy, matplotlib, pandas and ipython + iypthon notebook. Windows users can install [python(x,y)]  (#https://code.google.com/p/pythonxy/) or WinPython which comes with all these dependencies
+2. git (and a github account) (if on windows, you should install msysgit and then a git gui like tortoisegit)
+3. clone the opengrid repo (https://github.com/opengridcc/opengrid) to your hard drive.   
+4. check out the **develop branch**
 
 ## Obtaining the data
 
@@ -17,8 +17,10 @@ You need to install the following software and libraries. If it's not clear how 
 
 We have a google spreadsheet with the meta-information of each participating household.  This data is entered in a google form by the participants and can be accessed when the password to the opengrid google account is known. 
 
-* obtain the file *og.txt* containing the passwords used in *opengrid*.  You can get this file by sending an email to roel or another opengrid developer.  Save this file in the */library* folder.
-* install the gspread library: pip install gspread.
+* Obtain the *[houseprint]* and *[opengrid_server]* passwords used in *opengrid*.  You can get this by sending an email to roel or another opengrid developer. 
+* Add these passwords to the 'opengrid.cfg exampe' file, and store th file in the *\libraries* folder, using the name "opengrid.cfg"
+* You can add the default [data] folder in this config file as well.
+* Install the gspread library: pip install gspread.
 * in the */scripts* folder, run the script *cache_anonymous_houseprint.py*.  You can run this script by typing this in a command window or terminal: "python cache_anonymous_houseprint.py"
 
 
@@ -26,12 +28,11 @@ We have a google spreadsheet with the meta-information of each participating hou
 
 On the *opengrid* server, we currently have a few jobs running that collect the monitoring data of all participants. This data is zipped and stored on a private webserver.  You can obtain this data as follows.
 
-* get the file *og.txt* as mentioned above
-* start an ipython notebook in the */scripts* subfolder of the *opengrid* codebase.  You can start a notebook by opening a command window or terminal in this folder and typing "ipython notebook".  A new window should open in your browser with a list of the notebooks available in the */scripts* folder
+* Fill in the required passwords in the *opengrid.cfg* file, as mentioned above
+* Start an ipython notebook in the */scripts* subfolder of the *opengrid* codebase.  You can start a notebook by opening a command window or terminal in this folder and typing "ipython notebook".  A new window should open in your browser with a list of the notebooks available in the */scripts* folder. (In Windows, you can create (or copy a shortcut to Ipython notebook, with "starting directory" -under shortcut options- set to your */scripts* folder)
 * click on the *Synchronize data* notebook 
-* in the second cell, enter the path in which the data is to be saved
+* in the second cell, enter the path in which the data is to be saved (or fill it in in the config file)
 * run the notebook (in the menu: cell-->run all or type shift-enter in both cells to execute them)
-
 
 ## Running your first script
 
