@@ -25,12 +25,12 @@ Contains jobs and (interactive) scripts.
 We have two virtual servers:
 
 #### Public
-http://95.85.34.168/
+http://95.85.34.168/  
 root =  /var/www/public
 
 Private
 -----------
-http://95.85.34.168:8080/
+http://95.85.34.168:8080/  
 root = /var/www/private
 
 # Dasling 
