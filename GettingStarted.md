@@ -18,7 +18,7 @@ You need to install the following software and libraries. If it's not clear how 
 We have a google spreadsheet with the meta-information of each participating household.  This data is entered in a google form by the participants and can be accessed when the password to the opengrid google account is known. 
 
 * Obtain the *[houseprint]* and *[opengrid_server]* passwords used in *opengrid*.  You can get this by sending an email to roel or another opengrid developer. 
-* Add these passwords to the 'opengrid.cfg exampe' file, and store th file in the *\libraries* folder, using the name "opengrid.cfg"
+* Add these passwords to the 'opengrid.cfg exampe' file, and store th file in the *\library* folder, using the name "opengrid.cfg"
 * You can add the default [data] folder in this config file as well.
 * Install the gspread library: pip install gspread.
 * in the */scripts* folder, run the script *cache_anonymous_houseprint.py*.  You can run this script by typing this in a command window or terminal: "python cache_anonymous_houseprint.py"
