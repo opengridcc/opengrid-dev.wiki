@@ -10,6 +10,6 @@ In this wiki, you will find the following pages:
 
 [[Goals and target functionalities op opengrid |opengrid-wish-list]]
 
-[Inspiration]
+[[Inspiration]]
 
 [[Overview of potentially useful technologies and frameworks|Technologies and frameworks]].
