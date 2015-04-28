@@ -4,10 +4,12 @@ Welcome to the *opengrid* wiki!
 
 In this wiki, you will find the following pages:
 
-[[Getting started as *opengrid* developer|GettingStarted]]
+[[Getting started as opengrid developer|GettingStarted]]
 
-[[Overview of *opengrid* code|CodeOverview]]
+[[Overview of opengrid code|CodeOverview]]
 
-[[Goals and target functionalities op *opengrid* |opengrid-wish-list]]
+[[Goals and target functionalities op opengrid |opengrid-wish-list]]
+
+[Inspiration]
 
 [[Overview of potentially useful technologies and frameworks|Technologies and frameworks]].
