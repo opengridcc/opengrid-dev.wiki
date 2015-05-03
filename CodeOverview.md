@@ -22,16 +22,19 @@ Contains jobs and (interactive) scripts.
 **Scripts** are pieces of code with a specific goal, like one type of data analysis.  They should be programmed in such a way that they can run on any computer configured with opengrid code.  Often, scripts are work in progress, and have the ambition to evolve into a job. 
 
 # Web server
-We have two virtual servers:
+We have three virtual servers:
 
 #### Public
 http://95.85.34.168/  
 root =  /var/www/public
 
-Private
------------
+#### Private
 http://95.85.34.168:8080/  
 root = /var/www/private
+
+#### Website
+http://95.85.34.168:5000
+root = /usr/local/src/website
 
 # Conventions
 
