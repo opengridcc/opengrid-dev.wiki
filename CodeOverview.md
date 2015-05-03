@@ -14,14 +14,14 @@ This module stores timeseries data in a more disk space efficient way then `fluk
 
 `tsd.getAllData()` -> returns a dictionary with two lists: one list containing timestamps and one list containing the measurements (stored as floats).
 
-## Scripts
+# Scripts
 Contains jobs and (interactive) scripts.  
 
 **Jobs** are tailored scripts to run on the opengrid virtual machine on a regular basis through a crontab job.  Therefore, jobs can have absolute path settings and functionality that is only useful on this server.  Every job has a filename starting with `job_`.  Most jobs will be normal python files (no ipython notebooks).
 
 **Scripts** are pieces of code with a specific goal, like one type of data analysis.  They should be programmed in such a way that they can run on any computer configured with opengrid code.  Often, scripts are work in progress, and have the ambition to evolve into a job. 
 
-## Web server
+# Web server
 We have two virtual servers:
 
 #### Public
@@ -33,4 +33,19 @@ Private
 http://95.85.34.168:8080/  
 root = /var/www/private
 
-# Dasling 
+# Conventions
+
+Sensor categories for electricity sensors. See also [issue 54](https://github.com/opengridcc/opengrid/issues/54)
+
+* gridExport	metering of electricity export via grid connection
+* pvProd	electricity generation of PV-system
+* gridImport	metering of electricity import via grid connection (non-reversible)
+* gridNet	net metering of grid connection (reversible meter)
+* gridCons	total electricity consumpion after grid connection, including self-consumed PV-generation
+* gridWater	metering of total drinking water import
+* gridSub	submeter of gridCons
+* gridGas	metering of total natural gas import
+* heatProd	heat generation of a system (via calorific meter)
+	
+Om de siteverbruiken te kennen werk je met een 'metric' die 'meterdata' aggregeert:
+* siteCons	=gridNet+gridImport+pvProd-gridExport+gridCons
