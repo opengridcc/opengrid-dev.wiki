@@ -36,7 +36,15 @@ root = /var/www/private
 http://95.85.34.168:5000
 root = /usr/local/src/website
 
-# Conventions
+# Naming conventions data series
+
+<system><metric><direction>[<Time<]
+
+<system> = site | grid | pv | chp | solar | wind | hydro | boiler | compressed | heatpump | car | bike | geo| rain
+
+<metric> = Elec | Heat | Air | Gas | Fuel | Coal | BioMass | Water | Distance | Comfort | Garbage
+
+<direction> = Cons | Prod | Import | Export | Inductive | Capacitive
 
 Sensor categories for electricity sensors. See also [issue 54](https://github.com/opengridcc/opengrid/issues/54)
 
