@@ -51,15 +51,15 @@ root = /usr/local/src/website
 Sensor categories for electricity sensors. See also [issue 54](https://github.com/opengridcc/opengrid/issues/54)
 
 Examples:
-* gridElecExport	metering of electricity export via grid connection
-* pvElecProd	electricity generation of PV-system
-* gridElecImport	metering of electricity import via grid connection (non-reversible)
-* gridElecNet	net metering of grid connection (reversible meter)
-* siteElecCons	total electricity consumpion after grid connection, including self-consumed PV-generation
-* gridWaterImport	metering of total drinking water import
-* CircuitElecCons	submeter of gridCons
-* gridGasImport	metering of total natural gas import
-* boilerHeatProd	heat generation of a boiler (via calorific meter)
+* gridElecExport : metering of electricity export via grid connection
+* pvElecProd: electricity generation of PV-system
+* gridElecImport: metering of electricity import via grid connection (non-reversible)
+* gridElecNet: net metering of grid connection (reversible meter)
+* siteElecCons: total electricity consumpion after grid connection, including self-consumed PV-generation
+* gridWaterImport: metering of total drinking water import
+* CircuitElecCons: submeter of gridCons
+* gridGasImport: metering of total natural gas import
+* boilerHeatProd: heat generation of a boiler (via calorific meter)
 	
 Om de siteverbruiken te kennen werk je met een 'metric' die 'meterdata' aggregeert:
 * siteElecCons	= siteElecCons or (sum(ElecProd) + gridElecNet or (gridElecImport - gridElecExport))
