@@ -40,7 +40,7 @@ root = /usr/local/src/website
 
     <system><metric><direction>[<tariff<]
 
-    <system> = site | grid | pv | chp | solar | wind | hydro | boiler | compressed | heatpump | car | bike | geo | rain
+    <system> = site | grid | pv | chp | solar | wind | hydro | boiler | compressed | heatpump | car | bike | geo | rain | circuit
 
     <metric> = Elec | Heat | Air | Gas | Fuel | Coal | BioMass | Water | Distance | Comfort | Garbage
 
@@ -57,9 +57,9 @@ Examples:
 * gridElecNet	net metering of grid connection (reversible meter)
 * siteElecCons	total electricity consumpion after grid connection, including self-consumed PV-generation
 * gridWaterImport	metering of total drinking water import
-* gridElecSub	submeter of gridCons
+* CircuitElecCons	submeter of gridCons
 * gridGasImport	metering of total natural gas import
 * boilerHeatProd	heat generation of a boiler (via calorific meter)
 	
 Om de siteverbruiken te kennen werk je met een 'metric' die 'meterdata' aggregeert:
-* siteElecCons	= gridNet+gridImport+pvProd-gridExport+gridCons
+* siteElecCons	= siteElecCons or (sum(ElecProd) + gridElecNet or (gridElecImport - gridElecExport))
