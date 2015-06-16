@@ -38,25 +38,28 @@ root = /usr/local/src/website
 
 # Naming conventions data series
 
-    <system><metric><direction>[<Time<]
+    <system><metric><direction>[<tariff<]
 
-    <system> = site | grid | pv | chp | solar | wind | hydro | boiler | compressed | heatpump | car | bike | geo| rain
+    <system> = site | grid | pv | chp | solar | wind | hydro | boiler | compressed | heatpump | car | bike | geo | rain
 
-<metric> = Elec | Heat | Air | Gas | Fuel | Coal | BioMass | Water | Distance | Comfort | Garbage
+    <metric> = Elec | Heat | Air | Gas | Fuel | Coal | BioMass | Water | Distance | Comfort | Garbage
 
-<direction> = Cons | Prod | Import | Export | Inductive | Capacitive
+    <direction> = Cons=Export | Prod=Import | Inductive | Capacitive | Net
+
+    <tariff> = Day | Night | ExclusiveNight
 
 Sensor categories for electricity sensors. See also [issue 54](https://github.com/opengridcc/opengrid/issues/54)
 
-* gridExport	metering of electricity export via grid connection
-* pvProd	electricity generation of PV-system
-* gridImport	metering of electricity import via grid connection (non-reversible)
-* gridNet	net metering of grid connection (reversible meter)
-* gridCons	total electricity consumpion after grid connection, including self-consumed PV-generation
-* gridWater	metering of total drinking water import
-* gridSub	submeter of gridCons
-* gridGas	metering of total natural gas import
-* heatProd	heat generation of a system (via calorific meter)
+Examples:
+* gridElecExport	metering of electricity export via grid connection
+* pvElecProd	electricity generation of PV-system
+* gridElecImport	metering of electricity import via grid connection (non-reversible)
+* gridElecNet	net metering of grid connection (reversible meter)
+* siteElecCons	total electricity consumpion after grid connection, including self-consumed PV-generation
+* gridWaterImport	metering of total drinking water import
+* gridElecSub	submeter of gridCons
+* gridGasImport	metering of total natural gas import
+* boilerHeatProd	heat generation of a boiler (via calorific meter)
 	
 Om de siteverbruiken te kennen werk je met een 'metric' die 'meterdata' aggregeert:
-* siteCons	=gridNet+gridImport+pvProd-gridExport+gridCons
+* siteElecCons	= gridNet+gridImport+pvProd-gridExport+gridCons
