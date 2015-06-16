@@ -38,9 +38,9 @@ root = /usr/local/src/website
 
 # Naming conventions data series
 
-<system><metric><direction>[<Time<]
+    <system><metric><direction>[<Time<]
 
-<system> = site | grid | pv | chp | solar | wind | hydro | boiler | compressed | heatpump | car | bike | geo| rain
+    <system> = site | grid | pv | chp | solar | wind | hydro | boiler | compressed | heatpump | car | bike | geo| rain
 
 <metric> = Elec | Heat | Air | Gas | Fuel | Coal | BioMass | Water | Distance | Comfort | Garbage
 
