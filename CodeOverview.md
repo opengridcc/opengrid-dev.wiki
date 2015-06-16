@@ -36,7 +36,7 @@ root = /var/www/private
 http://95.85.34.168:5000
 root = /usr/local/src/website
 
-# Naming conventions sensor type
+# Sensor type naming conventions
 
     <system><metric><direction>[<tariff<]
 
