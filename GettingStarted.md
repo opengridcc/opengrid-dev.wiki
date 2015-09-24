@@ -25,6 +25,7 @@ You need to install the following software and libraries. If it's not clear how 
 2. git (and a github account) (if on windows, you should install msysgit and then a git gui like tortoisegit)
 3. clone the opengrid repo (https://github.com/opengridcc/opengrid) to your hard drive.   
 4. check out the **develop branch**
+5. add the path to this repo (without the /opengrid) to your PYTHONPATH environment variable
 
 ## Obtaining the data
 
