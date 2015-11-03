@@ -17,15 +17,14 @@ You need to install the following software and libraries. If it's not clear how 
 	* requests_futures
 	* ipython + iypthon notebook
 	* charts
-	* forecastio (pip install python-forecastio)
-	* geopy
+	* python-forecastio
+        * geopy
 
 	 For Windows users it is **highly recommended** to install python via a fully featured python installer like [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)](https://code.google.com/p/pythonxy/) or WinPython. 
 	 
 2. git (and a github account) (if on windows, you should install msysgit and then a git gui like tortoisegit)
 3. clone the opengrid repo (https://github.com/opengridcc/opengrid) to your hard drive.   
-4. check out the **develop branch**
-5. add the path to this repo (without the /opengrid) to your PYTHONPATH environment variable
+4. add the path to this repo (without the /opengrid) to your PYTHONPATH environment variable
 
 ## Obtaining the data
 
