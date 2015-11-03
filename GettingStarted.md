@@ -4,7 +4,7 @@ It's not hard to run the *opengrid* code on your computer and start writing your
 
 ## Installation requirements
 
-You need to install the following software and libraries. If it's not clear how to do this, we'll have to improve this wiki.
+You need to install the following software and libraries (using pip). If it's not clear how to do this, we'll have to improve this wiki.
 
 1. python 2.7 with the following packages:
 
@@ -15,13 +15,13 @@ You need to install the following software and libraries. If it's not clear how 
   * gspread
   * requests
   * requests_futures
-  * ipython + iypthon notebook
+  * ipython[notebook]
   * charts
   * python-forecastio
   * geopy
   * oauth2client
 
-	 For Windows users it is **highly recommended** to install python via a fully featured python installer like [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)](https://code.google.com/p/pythonxy/) or WinPython. 
+	 For Windows users it is **highly recommended** to install python via a fully featured python installer like [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)](https://code.google.com/p/pythonxy/) or WinPython. Alternatively, you can download [a scipy executable](http://sourceforge.net/projects/scipy/files/scipy/) and install the other packages using the method below.
 
          A requirements.txt containing all dependencies is available in opengrid/library.  You can install all dependencies with the following command: ``pip install -r requirements.txt``.  
 	 
