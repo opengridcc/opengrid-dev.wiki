@@ -20,7 +20,7 @@ You need to install the following software and libraries. If it's not clear how 
 	* forecastio (pip install python-forecastio)
 	* geopy
 
-	 For Windows users it is **highly recommended** to install python via a fully featured python installer like [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)] (#https://code.google.com/p/pythonxy/) or WinPython. 
+	 For Windows users it is **highly recommended** to install python via a fully featured python installer like [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)](https://code.google.com/p/pythonxy/) or WinPython. 
 	 
 2. git (and a github account) (if on windows, you should install msysgit and then a git gui like tortoisegit)
 3. clone the opengrid repo (https://github.com/opengridcc/opengrid) to your hard drive.   
