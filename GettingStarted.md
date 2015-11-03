@@ -22,8 +22,10 @@ You need to install the following software and libraries. If it's not clear how 
   * oauth2client
 
 	 For Windows users it is **highly recommended** to install python via a fully featured python installer like [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)](https://code.google.com/p/pythonxy/) or WinPython. 
+
+         A requirements.txt containing all dependencies is available in opengrid/library.  You can install all dependencies with the following command: ``pip install -r requirements.txt``.  
 	 
-2. git (and a github account) (if on windows, you should install msysgit and then a git gui like tortoisegit)
+2. git (and a github account) (if on windows, you could install msysgit and then a git gui like tortoisegit)
 3. clone the opengrid repo (https://github.com/opengridcc/opengrid) to your hard drive.   
 4. add the path to this repo (without the /opengrid) to your PYTHONPATH environment variable
 
