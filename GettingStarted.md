@@ -19,6 +19,7 @@ You need to install the following software and libraries. If it's not clear how 
 	* charts
 	* python-forecastio
         * geopy
+        * oauth2client
 
 	 For Windows users it is **highly recommended** to install python via a fully featured python installer like [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)](https://code.google.com/p/pythonxy/) or WinPython. 
 	 
