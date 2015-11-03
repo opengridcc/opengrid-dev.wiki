@@ -28,6 +28,7 @@ You need to install the following software and libraries (using pip). If it's no
 2. git (and a github account) (if on windows, you could install msysgit and then a git gui like tortoisegit)
 3. clone the opengrid repo (https://github.com/opengridcc/opengrid) to your hard drive.   
 4. add the path to this repo (without the /opengrid) to your PYTHONPATH environment variable
+5. clone tmpo-py from (https://github.com/flukso/tmpo-py) to a folder on your computer.
 
 ## Obtaining the data
 
@@ -35,12 +36,10 @@ You need to install the following software and libraries (using pip). If it's no
 
 We have a google spreadsheet with the meta-information of each participating household.  This data is entered in a google form by the participants and can be accessed when the password to the opengrid google account is known. 
 
-* Obtain the *[houseprint]* and *[opengrid_server]* passwords used in *opengrid*.  You can get this by sending an email to roel or another opengrid developer. 
-* Add these passwords to the 'opengrid.cfg exampe' file, and store th file in the *\library* folder, using the name "opengrid.cfg"
-* You can add the default [data] folder in this config file as well.
-* Install the gspread library: pip install gspread.
-* in the */scripts* folder, run the script *cache_anonymous_houseprint.py*.  You can run this script by typing this in a command window or terminal: "python cache_anonymous_houseprint.py"
-
+* Obtain two files: opengrid.cfg and a json file.  You can get this by sending an email to roel or another opengrid developer. 
+* Save both files to the opengrid/library folder
+* Edit the opengrid.cfg file and adapt all paths to your personal computer
+* in the */scripts* folder, start an ipython notebook by typing ``ipython notebook``in a terminal. Now you get a browser tab with a list of possible ipython notebooks.  Start the notebook *demo_houseprint.ipynb`` to sync the data and get an idea of the houseprint functionality. 
 
 ### Measurement data
 
