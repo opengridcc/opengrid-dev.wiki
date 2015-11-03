@@ -8,18 +8,18 @@ You need to install the following software and libraries. If it's not clear how 
 
 1. python 2.7 with the following packages:
 
-	* numpy
-	* scipy
-	* matplotlib
-	* pandas
-	* gspread
-	* requests
-	* requests_futures
-	* ipython + iypthon notebook
-	* charts
-	* python-forecastio
-        * geopy
-        * oauth2client
+  * numpy
+  * scipy
+  * matplotlib
+  * pandas
+  * gspread
+  * requests
+  * requests_futures
+  * ipython + iypthon notebook
+  * charts
+  * python-forecastio
+  * geopy
+  * oauth2client
 
 	 For Windows users it is **highly recommended** to install python via a fully featured python installer like [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)](https://code.google.com/p/pythonxy/) or WinPython. 
 	 
