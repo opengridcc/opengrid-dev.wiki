@@ -5,6 +5,7 @@ It's not hard to run the *opengrid* code on your computer and start writing your
 ## Installation requirements
 
 • If you are using Linux, run `sudo apt-get install python-pip python-dev libfreetype6-dev libpng-dev libblas-dev liblapack-dev gfortran`to install all required tools.
+
 • If you are using Mac OS X El Capitan, you might run in to some errors when running `sudo pip install opengrid`. This has to do with the default Python distribution on Mac using an older version of six, and it doesn't allow updates. The solution is to use a virtual environment: `sudo pip install virtualenv`, `virtualenv venv`. You can than activate this environment by running `source venv/bin/activate`. You can then again try `pip install opengrid`.
 
 You need to install the following software and libraries (using pip). If it's not clear how to do this, we'll have to improve this wiki.
