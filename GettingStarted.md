@@ -4,6 +4,8 @@ It's not hard to run the *opengrid* code on your computer and start writing your
 
 ## Installation requirements
 
+If you are using Linux, run `sudo apt-get install python-pip python-dev libfreetype6-dev libpng-dev libblas-dev liblapack-dev gfortran`to install all required tools.
+
 You need to install the following software and libraries (using pip). If it's not clear how to do this, we'll have to improve this wiki.
 
 1. python 2.7 with the following packages:
@@ -54,6 +56,5 @@ On the *opengrid* server, we currently have a few jobs running that collect the 
 ## Running your first script
 
 Now you're all set to run your first script. To be sure everything is working, try running one of the existing scripts, and then start hacking the code.  Do not forget that most scripts have a **Settings** section in one of the first cells where you can specify runtime options.  
-
 
 
