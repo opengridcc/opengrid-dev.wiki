@@ -37,8 +37,19 @@ You need to install the following software and libraries (using pip). If it's no
 	 
 2. git (and a github account) (if on windows, you could install msysgit and then a git gui like tortoisegit)
 3. clone the opengrid repo (https://github.com/opengridcc/opengrid) to your hard drive.   
-4. add the path to this repo (without the /opengrid) to your PYTHONPATH environment variable
-5. clone tmpo-py from (https://github.com/flukso/tmpo-py) to a folder on your computer.
+4. add the path to this repo (without the second /opengrid) to your PYTHONPATH environment variable
+
+## Forget installation, use docker
+Docker is a container virtualization platform for linux.  You can skip all of the installation steps by using docker.  Should work also on mac and windows where docker is run in lightweight linux virtual machines.  
+
+Instructions: 
+
+* Install docker
+* ./docker-build-dev.sh
+* ./docker-run-dev.sh
+
+Notebook kernel should be running at http://IP-OF-DOCKER-MACHINE:8888/
+(IP-OF-DOCKER-MACHINE should be localhost on a linux with a local docker install)
 
 ## Obtaining the data
 
