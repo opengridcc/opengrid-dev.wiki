@@ -60,7 +60,7 @@ We have a google spreadsheet with the meta-information of each participating hou
 * Obtain two files: opengrid.cfg and a json file.  You can get this by sending an email to roel or another opengrid developer. 
 * Save both files to the opengrid/library folder
 * Edit the opengrid.cfg file and adapt all paths to your personal computer
-* in the */scripts* folder, start an ipython notebook by typing ``ipython notebook``in a terminal. Now you get a browser tab with a list of possible ipython notebooks.  Start the notebook *demo_houseprint.ipynb`` to sync the data and get an idea of the houseprint functionality. 
+* in the */notebook* folder, start an ipython notebook by typing ``jupyter notebook``in a terminal. Now you get a browser tab with a list of possible ipython notebooks.  Start the notebook *demo_houseprint.ipynb`` to sync the data and get an idea of the houseprint functionality. 
 
 ### Measurement data
 
