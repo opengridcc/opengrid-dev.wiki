@@ -58,7 +58,7 @@ Notebook kernel should be running at http://IP-OF-DOCKER-MACHINE:8888/
 We have a google spreadsheet with the meta-information of each participating household.  This data is entered in a google form by the participants and can be accessed when the password to the opengrid google account is known. 
 
 * Obtain two files: opengrid.cfg and a json file.  You can get this by sending an email to roel or another opengrid developer. 
-* Save both files to the opengrid/library folder
+* Save both files to the opengrid/config folder
 * Edit the opengrid.cfg file and adapt all paths to your personal computer
 * in the */notebook* folder, start an ipython notebook by typing ``jupyter notebook``in a terminal. Now you get a browser tab with a list of possible ipython notebooks.  Start the notebook *demo_houseprint.ipynb`` to sync the data and get an idea of the houseprint functionality. 
 
