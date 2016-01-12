@@ -22,10 +22,10 @@ You need to install the following software and libraries (using pip). If it's no
   * scipy
   * matplotlib
   * pandas
-  * gspread
+  * gspread (version 0.2.5)
   * requests
   * requests_futures
-  * ipython[notebook]
+  * jupyter
   * charts
   * python-forecastio
   * geopy
