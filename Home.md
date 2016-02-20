@@ -4,7 +4,7 @@ Welcome to the *opengrid* wiki!
 
 In this wiki, you will find the following pages:
 
-[[Getting started as opengrid developer|GettingStarted]]
+[[Getting started as opengrid user or developer|GettingStarted]]
 
 [[Overview of opengrid code|CodeOverview]]
 
