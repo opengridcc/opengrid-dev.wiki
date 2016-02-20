@@ -2,42 +2,52 @@
 
 It's not hard to run the *opengrid* code on your computer and start writing your own data analysis and visualization scripts. Just follow these steps below.
 
-## Installation requirements
-
-• On Linux:
+## Installation as user <a name="installation_as_user"></a>
+### Linux:
 ```
 sudo apt-get update
 sudo apt-get install python-numpy python-pandas ipython python-pip
 sudo pip install -U pip
 sudo pip install opengrid
 ```
+### Windows
+For Windows users it is **highly recommended** to install python via a fully featured python installer.  We've had good results with [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)](https://code.google.com/p/pythonxy/) or WinPython.
+Normally, these python suites come with pip, but anaconda (also) has it's own package manager (which doubles as virtual environment manager.  So you can now install opengrid with
+```
+pip install opengrid
+```
+or for anaconda:
+```
+conda install opengrid
 
-• If you are using Mac OS X El Capitan, you might run in to some errors when running `sudo pip install opengrid`. This has to do with the default Python distribution on Mac using an older version of six, and it doesn't allow updates. The solution is to use a virtual environment: `sudo pip install virtualenv`, `virtualenv venv`. You can than activate this environment by running `source venv/bin/activate`. You can then again try `pip install opengrid`.
+```
 
-You need to install the following software and libraries (using pip). If it's not clear how to do this, we'll have to improve this wiki.
+### MacOs
+If you are using Mac OS X El Capitan, you might run in to some errors when running `sudo pip install opengrid`. This has to do with the default Python distribution on Mac using an older version of six, and it doesn't allow updates. The solution is to use a virtual environment: `sudo pip install virtualenv`, `virtualenv venv`. You can than activate this environment by running `source venv/bin/activate`. You can then again try `pip install opengrid`.
 
-1. python 2.7 with the following packages:
+## Installation as developer
+As developer, we don't need the opengrid package, but the source code. Then we need to install all dependencies.
 
-  * numpy
-  * scipy
-  * matplotlib
-  * pandas
-  * gspread (version 0.2.5)
-  * requests
-  * requests_futures
-  * jupyter
-  * charts
-  * python-forecastio
-  * geopy
-  * oauth2client
+### Getting the source code
+1. Install git.  For windows and mac, we recommend [SourceTree](#https://www.atlassian.com/software/sourcetree/overview/).
+1. Fork the opengrid repo (https://github.com/opengridcc/opengrid) to your personal github account, then clone to your hard drive.
+1. Aadd the path to this repo (without the second /opengrid) to your PYTHONPATH environment variable
 
-	 For Windows users it is **highly recommended** to install python via a fully featured python installer like [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)](https://code.google.com/p/pythonxy/) or WinPython. Alternatively, you can download [a scipy executable](http://sourceforge.net/projects/scipy/files/scipy/) and install the other packages using the method below.
+### Installing dependencies
+A requirements.txt containing all dependencies is available in the root of opengrid.  You can install all dependencies with the following command: ``(sudo) pip install -r requirements.txt``.
+You may have to ensure an up-to-date python installation first based on the [instructions above](#installation_as_user).
 
-         A requirements.txt containing all dependencies is available in opengrid/library.  You can install all dependencies with the following command: ``pip install -r requirements.txt``.  
-	 
-2. git (and a github account) (if on windows, you could install msysgit and then a git gui like tortoisegit)
-3. clone the opengrid repo (https://github.com/opengridcc/opengrid) to your hard drive.   
-4. add the path to this repo (without the second /opengrid) to your PYTHONPATH environment variable
+Note: the instructions above may not give you the last versions of numpy, ipython, scipy etc.  If you want the most recent versions, you can use the commands below:
+```
+apt-get build-dep python-numpy
+pip install -U pip
+pip install -r requirements.txt
+```
+
+Note: if you want to get rid of the "sudo pip" and you prefer not to use venv, the recommended way is to use:
+```
+pip install --user packagename
+```
 
 ## Forget installation, use docker
 Docker is a container virtualization platform for linux.  You can skip all of the installation steps by using docker.  Should work also on mac and windows where docker is run in lightweight linux virtual machines.  
