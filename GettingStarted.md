@@ -1,9 +1,7 @@
-# Getting started
-
 It's not hard to run the *opengrid* code on your computer and start writing your own data analysis and visualization scripts. Just follow these steps below.
 
 ## Installation as user <a name="installation_as_user"></a>
-### Linux:
+### Linux
 ```
 sudo apt-get update
 sudo apt-get install python-numpy python-pandas ipython python-pip
@@ -12,7 +10,7 @@ sudo pip install opengrid
 ```
 ### Windows
 For Windows users it is **highly recommended** to install python via a fully featured python installer.  We've had good results with [Anaconda](http://docs.continuum.io/anaconda/index), [python(x,y)](https://code.google.com/p/pythonxy/) or WinPython.
-Normally, these python suites come with pip, but anaconda (also) has it's own package manager (which doubles as virtual environment manager.  So you can now install opengrid with
+Normally, these python suites come with pip, but anaconda (also) has it's own package manager *conda* (which doubles as virtual environment manager).  So you can now install opengrid with
 ```
 pip install opengrid
 ```
