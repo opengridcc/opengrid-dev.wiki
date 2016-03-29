@@ -29,7 +29,8 @@ As developer, we don't need the opengrid package, but the source code. Then we n
 ### Getting the source code
 1. Install git.  For windows and mac, we recommend [SourceTree](#https://www.atlassian.com/software/sourcetree/overview/).
 1. Fork the opengrid repo (https://github.com/opengridcc/opengrid) to your personal github account, then clone to your hard drive.
-1. Aadd the path to this repo (without the second /opengrid) to your PYTHONPATH environment variable
+1. Add the path to this repo (without the second /opengrid) to your PYTHONPATH environment variable. Don't put the PYTHONPATH just in your IDE, that won't work. For MacOS: you need to paste the path in your ~/.bashrc file.
+
 
 ### Installing dependencies
 A requirements.txt containing all dependencies is available in the root of opengrid.  You can install all dependencies with the following command: ``(sudo) pip install -r requirements.txt``.
