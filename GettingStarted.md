@@ -64,12 +64,13 @@ Notebook kernel should be running at http://IP-OF-DOCKER-MACHINE:8888/
 
 ### Meta information
 
-We have a google spreadsheet with the meta-information of each participating household.  This data is entered in a google form by the participants and can be accessed when the password to the opengrid google account is known. 
+We have a google spreadsheet with the meta-information of each participating household.  This data is entered in a google form by the participants and can be accessed via a json passfile. 
 
-* Obtain two files: opengrid.cfg and a json file.  You can get this by sending an email to roel or another opengrid developer. 
-* Save both files to the opengrid/config folder
-* Edit the opengrid.cfg file and adapt all paths to your personal computer
-* in the */notebook* folder, start an ipython notebook by typing ``jupyter notebook``in a terminal. Now you get a browser tab with a list of possible ipython notebooks.  Start the notebook *demo_houseprint.ipynb`` to sync the data and get an idea of the houseprint functionality. 
+* Obtain the keyfile from the the [opengrid website](#https://www.opengrid.be).  You'll have to login on the website (through github) and only if you are a (public) contributor to the opengridcc organisation, you  will be able to access this file [here](#https://www.opengrid.be/sandbox/file/houseprint-d74f58100c93.json).  
+* Save this file to the opengrid/config folder
+* Copy the opengrid.cfg.example file to opengrid.cfg (and adapt all paths to your personal computer if you have a different setup). 
+
+When you have started the Jupyter notebook server (directly or through docker), you'll get a browser tab with a list of possible ipython notebooks.  Start the notebook *demo_houseprint.ipynb`` to sync the data and get an idea of the houseprint functionality. 
 
 ### Measurement data
 
