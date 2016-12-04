@@ -78,10 +78,8 @@ folder: /Users/Gert/opengrid/data/
 json: /Users/Gert/opengrid/opengrid/config/houseprint-d74f58100c93.json
 
 [tmpo]
-folder: /mnt/data/work/opengrid/code/tmpo-py
+folder: /Users/Gert/tmpo-py
 data: /Users/Gert/opengrid/data/
-
-
 ```
 When you have started the Jupyter notebook server (directly or through docker), you'll get a browser tab with a list of possible ipython notebooks.  Start the notebook *demo_houseprint.ipynb`` to sync the data and get an idea of the houseprint functionality. 
 
