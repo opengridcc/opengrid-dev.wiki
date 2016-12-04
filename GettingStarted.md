@@ -69,8 +69,20 @@ We have a google spreadsheet with the meta-information of each participating hou
 * Obtain the keyfile from the the [opengrid website](#https://www.opengrid.be).  You'll have to login on the website (through github) and only if you are a (public) contributor to the opengridcc organisation, you  will be able to access this file [here](#https://www.opengrid.be/sandbox/file/houseprint-d74f58100c93.json).  
 * Save this file to the opengrid/config folder
 * Ask one of the opengrid developers for your version of the opengrid.cfg file and save it also in the opengrid/config folder
-* Open the opengrid.cfg file and change the folder paths to your situation (depending where you have put the opengrid and tmpo-py folder). To give an example:
+* Open the opengrid.cfg file and change the folder paths to your situation (depending on where you have put the opengrid and tmpo-py folder). To give an example:
+```
+[data]
+folder: /Users/Gert/opengrid/data/
 
+[houseprint]
+json: /Users/Gert/opengrid/opengrid/config/houseprint-d74f58100c93.json
+
+[tmpo]
+folder: /mnt/data/work/opengrid/code/tmpo-py
+data: /Users/Gert/opengrid/data/
+
+
+```
 When you have started the Jupyter notebook server (directly or through docker), you'll get a browser tab with a list of possible ipython notebooks.  Start the notebook *demo_houseprint.ipynb`` to sync the data and get an idea of the houseprint functionality. 
 
 ### Measurement data
