@@ -77,7 +77,7 @@ When you have started the Jupyter notebook server (directly or through docker), 
 On the *opengrid* server, we currently have a few jobs running that collect the monitoring data of all participants. This data is zipped and stored on a private webserver.  You can obtain this data as follows.
 
 * Fill in the required passwords in the *opengrid.cfg* file, as mentioned above
-* Start an ipython notebook in the */scripts* subfolder of the *opengrid* codebase.  You can start a notebook by opening a command window or terminal in this folder and typing "ipython notebook".  A new window should open in your browser with a list of the notebooks available in the */scripts* folder. (In Windows, you can create (or copy a shortcut to Ipython notebook, with "starting directory" -under shortcut options- set to your */scripts* folder)
+* Start an ipython notebook in the */scripts* subfolder of the *opengrid* codebase.  You can start a notebook by opening a command window or terminal in this folder and typing "ipython notebook" or "jupyter notebook".  A new window should open in your browser with a list of the notebooks available in the */scripts* folder. (In Windows, you can create (or copy a shortcut to Ipython notebook, with "starting directory" -under shortcut options- set to your */scripts* folder)
 * click on the *Synchronize data* notebook 
 * in the second cell, enter the path in which the data is to be saved (or fill it in in the config file)
 * run the notebook (in the menu: cell-->run all or type shift-enter in both cells to execute them)
