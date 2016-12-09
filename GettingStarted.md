@@ -33,7 +33,10 @@ As developer, we don't need the opengrid package, but the source code. Then we n
 
 
 ### Installing dependencies
-A requirements.txt containing all dependencies is available in the root of opengrid.  You can install all dependencies with the following command: ``(sudo) pip install -r requirements.txt``.
+MacOs: we recommend to always work with a virtual environment, see [above](https://github.com/opengridcc/opengrid/wiki/GettingStarted#macos) how to install. When in your new virtual environment, first update pip: `pip install --upgrade pip` and then follow the same steps below.
+
+A requirements.txt containing all dependencies is available in the root of opengrid. 
+You can install all dependencies with the following command: `pip install -r requirements.txt`.
 You may have to ensure an up-to-date python installation first based on the [instructions above](#installation_as_user).
 
 Note: the instructions above may not give you the last versions of numpy, ipython, scipy etc.  If you want the most recent versions, you can use the commands below:
