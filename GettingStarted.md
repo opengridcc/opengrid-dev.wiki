@@ -66,7 +66,7 @@ Notebook kernel should be running at http://IP-OF-DOCKER-MACHINE:8888/
 
 We have a google spreadsheet with the meta-information of each participating household.  This data is entered in a google form by the participants and can be accessed via a json passfile. 
 
-* Obtain the keyfile from the the [opengrid website](#https://www.opengrid.be).  You'll have to login on the website (through github) and only if you are a (public) contributor to the opengridcc organisation, you  will be able to access this file [here](#https://www.opengrid.be/sandbox/file/houseprint-d74f58100c93.json).  
+* Obtain the keyfile (.json) from the the [opengrid website](#https://www.opengrid.be).  You'll have to login on the website (through github) and only if you are a (public) contributor to the opengridcc organisation, you  will be able to access this file [here](#https://www.opengrid.be/sandbox/file/houseprint-d74f58100c93.json).  
 * Save this file to the opengrid/config folder
 * Open the opengrid.cfg file and change the folder paths to your situation (depending on where you have put the opengrid and tmpo-py folder). To give an example:
 ```
