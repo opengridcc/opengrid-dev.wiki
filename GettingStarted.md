@@ -17,7 +17,6 @@ pip install opengrid
 or for anaconda:
 ```
 conda install opengrid
-
 ```
 
 ### MacOs
