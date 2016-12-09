@@ -33,7 +33,7 @@ As developer, we don't need the opengrid package, but the source code. Then we n
 
 
 ### Installing dependencies
-MacOs: we recommend to always work with a virtual environment, see [above](https://github.com/opengridcc/opengrid/wiki/GettingStarted#macos) how to install. When in your new virtual environment, first update pip: `pip install --upgrade pip` and then follow the same steps below.
+MacOs: we recommend to always work with a virtual environment (venv), see [above](https://github.com/opengridcc/opengrid/wiki/GettingStarted#macos) how to install. When in your new venv, first update pip: `pip install --upgrade pip` and then follow the same steps below.
 
 A requirements.txt containing all dependencies is available in the root of opengrid. 
 You can install all dependencies with the following command: `pip install -r requirements.txt`.
