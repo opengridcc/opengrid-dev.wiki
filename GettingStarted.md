@@ -20,7 +20,8 @@ conda install opengrid
 ```
 
 ### MacOs
-If you are using Mac OS X El Capitan, you might run in to some errors when running `sudo pip install opengrid`. This has to do with the default Python distribution on Mac using an older version of six, and it doesn't allow updates. The solution is to use a virtual environment: `sudo pip install virtualenv`, `virtualenv venv`. You can than activate this environment by running `source venv/bin/activate`. More info: [here](http://docs.python-guide.org/en/latest/dev/virtualenvs/). Are you a user and not a developer? => Install opengrid in your new virtual environment: `pip install opengrid`.
+If you are using Mac OS X El Capitan, you might run in to some errors when running `sudo pip install opengrid`. This has to do with the default Python distribution on Mac using an older version of six, and it doesn't allow updates. 
+The solution is to use a virtual environment: `sudo pip install virtualenv`, `virtualenv venv`. You can than activate this environment by running `source venv/bin/activate`. More info: [here](http://docs.python-guide.org/en/latest/dev/virtualenvs/). Are you a user and not a developer? => Install opengrid in your new virtual environment: `pip install opengrid`.
 
 ## Installation as developer
 As developer, we don't need the opengrid package, but the source code. Then we need to install all dependencies.
